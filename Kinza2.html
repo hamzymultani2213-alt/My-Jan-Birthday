@@ -1,0 +1,1469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Kinzuu | With All My Love ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #ef9cbd;
+    --deep-pink: #c85e91;
+    --rose: #f7d2e3;
+    --lavender: #d9c9fa;
+    --purple: #9879c9;
+    --cream: #fff8fb;
+    --ink: #63475e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--ink);
+    background: #fff7fb;
+    overflow-x: hidden;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+section {
+    padding: 100px 20px;
+    position: relative;
+    text-align: center;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    color: var(--deep-pink);
+    font-weight: 400;
+}
+
+.serif {
+    font-family: 'Playfair Display', serif;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 10px;
+    color: #a77c9d;
+    margin-bottom: 17px;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(45px, 8vw, 76px);
+    color: var(--deep-pink);
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    max-width: 650px;
+    margin: 0 auto 42px;
+    line-height: 2;
+    font-size: 13px;
+    color: #947c91;
+}
+
+.romantic-btn {
+    display: inline-block;
+    border: 0;
+    padding: 15px 30px;
+    border-radius: 50px;
+    color: white;
+    background: linear-gradient(120deg, #e98eb7, #a58bd9);
+    box-shadow: 0 10px 30px #d89cbd55;
+    font-size: 13px;
+    transition: .35s;
+}
+
+.romantic-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px #c98bbd77;
+}
+
+.heart-divider {
+    color: #e69abe;
+    font-size: 21px;
+    letter-spacing: 10px;
+    margin: 25px 0;
+}
+
+/* Background */
+
+.glow {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    filter: blur(75px);
+    opacity: .35;
+    pointer-events: none;
+}
+
+.glow.one {
+    background: #f4a9ce;
+    top: 10%;
+    left: -100px;
+}
+
+.glow.two {
+    background: #bca5f3;
+    bottom: 5%;
+    right: -100px;
+}
+
+/* Floating hearts */
+
+.floating-heart {
+    position: fixed;
+    bottom: -40px;
+    z-index: 2;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    opacity: .7;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+/* Hero */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 40px 22px;
+    background:
+        radial-gradient(circle at 15% 20%, #ffe0ed, transparent 35%),
+        radial-gradient(circle at 90% 85%, #ded2ff, transparent 40%),
+        linear-gradient(140deg, #fff7fa, #f3edff);
+}
+
+.hero-content {
+    max-width: 850px;
+    z-index: 3;
+    position: relative;
+}
+
+.hero-small {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #a47b9f;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(72px, 14vw, 145px);
+    line-height: 1.05;
+    font-weight: 400;
+    color: #d875a3;
+    margin: 25px 0 0;
+    text-shadow: 0 8px 35px #e8b5d7;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(19px, 4vw, 30px);
+    font-weight: 400;
+    color: #876b9b;
+    margin: 10px 0 25px;
+}
+
+.hero-description {
+    max-width: 600px;
+    line-height: 2.1;
+    font-size: 14px;
+    margin: auto;
+    color: #89758f;
+}
+
+.hero-heart {
+    font-size: 52px;
+    margin: 30px 0;
+    animation: heartbeat 1.6s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.17); }
+}
+
+.scroll-note {
+    margin-top: 38px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a68aa7;
+}
+
+/* Navigation */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 15px 10px;
+    background: #fffafded;
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid #f2dfeb;
+}
+
+nav a {
+    font-size: 11px;
+    color: #856986;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #d66c9d;
+}
+
+/* Intro */
+
+.intro {
+    background: linear-gradient(180deg, #fff7fb, #fff0f7);
+}
+
+.intro-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 35px;
+    border: 1px solid #f2d8e7;
+    border-radius: 30px;
+    background: #ffffffb8;
+    box-shadow: 0 15px 45px #d9b0cf22;
+}
+
+.intro-card p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(17px, 3vw, 22px);
+    font-style: italic;
+    line-height: 2;
+    color: #80677e;
+    margin: 15px 0;
+}
+
+/* Memories */
+
+.memories {
+    background: linear-gradient(180deg, #fff0f7, #f9f3ff);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px 12px 22px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px #bd9bbd30;
+    transition: .35s;
+}
+
+.photo-card:nth-child(odd) {
+    transform: rotate(-1.5deg);
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(0);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.photo-card p {
+    font-family: 'Great Vibes', cursive;
+    color: #c76f9d;
+    font-size: 28px;
+    padding: 18px 5px 0;
+}
+
+/* Deep feelings */
+
+.feelings {
+    background:
+        radial-gradient(circle at top right, #e9dcff, transparent 45%),
+        linear-gradient(135deg, #fff8fb, #fceaf4);
+}
+
+.feelings-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 35px;
+    border-radius: 30px;
+    background: #ffffffbf;
+    border: 1px solid #f3d6e7;
+    box-shadow: 0 15px 50px #d6a7c52b;
+}
+
+.feelings-box p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(16px, 3vw, 20px);
+    line-height: 2.15;
+    margin: 24px 0;
+    color: #765d77;
+}
+
+.feelings-box .signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    color: #d16f9e;
+    margin-top: 35px;
+}
+
+/* Reasons */
+
+.reasons {
+    background: #fff8fc;
+}
+
+.reason-grid {
+    max-width: 950px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.reason {
+    padding: 30px 20px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #fff, #fff0f7);
+    border: 1px solid #f4d9e9;
+    box-shadow: 0 8px 22px #d8b1d222;
+}
+
+.reason span {
+    font-size: 35px;
+}
+
+.reason h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin: 15px 0 10px;
+    color: #a35d87;
+}
+
+.reason p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #947c91;
+}
+
+/* Letters */
+
+.letters-section {
+    background: linear-gradient(145deg, #f6edff, #fff0f7);
+}
+
+.letters-grid {
+    max-width: 1000px;
+    margin: 45px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.letter-card {
+    border: 1px solid #f0d2e6;
+    background: #ffffffd9;
+    border-radius: 22px;
+    padding: 30px 20px;
+    color: #8c6487;
+    box-shadow: 0 10px 25px #bda0d522;
+    transition: .3s;
+}
+
+.letter-card:hover {
+    transform: translateY(-8px);
+    background: white;
+}
+
+.letter-card span {
+    font-size: 39px;
+}
+
+.letter-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.letter-card p {
+    font-size: 11px;
+}
+
+/* Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: #4d365b99;
+    backdrop-filter: blur(6px);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-paper {
+    width: 100%;
+    max-width: 570px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 50px 35px;
+    border-radius: 25px;
+    background: linear-gradient(140deg, #fffafc, #f4edff);
+    box-shadow: 0 20px 70px #3f2b5555;
+    position: relative;
+    animation: appear .35s ease;
+}
+
+@keyframes appear {
+    from { transform: translateY(20px) scale(.94); opacity: 0; }
+    to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.modal-paper h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #cb6e9d;
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.modal-paper p {
+    font-family: 'Playfair Display', serif;
+    line-height: 2.1;
+    font-size: 17px;
+    margin-top: 25px;
+    color: #7d637e;
+}
+
+.close {
+    position: absolute;
+    right: 18px;
+    top: 12px;
+    background: transparent;
+    border: 0;
+    font-size: 30px;
+    color: #b77b9d;
+}
+
+/* Video */
+
+.video-section {
+    background: #fff8fc;
+}
+
+.video-frame {
+    max-width: 780px;
+    padding: 13px;
+    margin: 35px auto;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 15px 45px #b995c633;
+}
+
+.video-frame video {
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+    max-height: 520px;
+    background: #f2e7f2;
+}
+
+/* Promise */
+
+.promise-section {
+    background: linear-gradient(135deg, #fce6f2, #eee6ff);
+}
+
+.promise-card {
+    max-width: 800px;
+    margin: auto;
+    padding: 50px 30px;
+    background: #ffffffa8;
+    border: 1px solid #efd2e7;
+    border-radius: 30px;
+}
+
+.promise-card p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(17px, 3vw, 21px);
+    line-height: 2.1;
+    margin: 18px 0;
+    color: #765e7b;
+}
+
+/* Birthday finale */
+
+.finale {
+    background:
+        radial-gradient(circle at top left, #f9d3e8, transparent 40%),
+        radial-gradient(circle at bottom right, #d9c9ff, transparent 45%),
+        linear-gradient(140deg, #fff4fa, #f0e9ff);
+    padding: 120px 20px;
+}
+
+.cake {
+    font-size: 100px;
+    margin: 30px 0;
+    animation: heartbeat 2s infinite;
+}
+
+.finale-intro {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 14px;
+    line-height: 2;
+    color: #8b7390;
+}
+
+.final-message {
+    display: none;
+    max-width: 750px;
+    margin: 40px auto 0;
+    padding: 40px 30px;
+    background: #ffffffc9;
+    border: 1px solid #f0d1e4;
+    border-radius: 28px;
+    box-shadow: 0 15px 45px #b48abf33;
+    animation: appear .7s ease;
+}
+
+.final-message.show {
+    display: block;
+}
+
+.final-message p {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    line-height: 2.1;
+    margin: 18px 0;
+}
+
+.final-message .script {
+    font-size: 43px;
+    margin-top: 28px;
+}
+
+footer {
+    padding: 35px 15px;
+    text-align: center;
+    background: #fff8fc;
+    color: #a17f9d;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.music-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 50;
+    border: none;
+    border-radius: 50px;
+    padding: 13px 19px;
+    background: linear-gradient(120deg, #df82b2, #a58bd9);
+    color: white;
+    font-size: 12px;
+    box-shadow: 0 7px 25px #ba8bc477;
+}
+
+/* Confetti */
+
+.confetti {
+    position: fixed;
+    top: -40px;
+    z-index: 150;
+    pointer-events: none;
+    animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(700deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 600px) {
+    section {
+        padding: 75px 16px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .intro-card,
+    .feelings-box,
+    .promise-card {
+        padding: 35px 20px;
+    }
+
+    .photo-card img {
+        height: 420px;
+    }
+
+    .modal-paper {
+        padding: 45px 23px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ROMANTIC MUSIC -->
+
+<audio id="music" loop preload="none">
+    <source src="music/our-song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-button" id="musicButton"
+        onclick="toggleMusic()">
+    ♫ Play Our Song
+</button>
+
+<!-- OPENING -->
+
+<header class="hero" id="home">
+
+    <div class="glow one"></div>
+    <div class="glow two"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-small">
+            A little world made only for you
+        </div>
+
+        <h1>Happy Birthday</h1>
+
+        <h2>To My Beautiful Kinzuu ❤️</h2>
+
+        <p class="hero-description">
+            If I could wrap my feelings into a gift,
+            it would still not be enough to show you
+            how much you mean to me.
+            So today, I made you a little world of words,
+            memories, and love.
+        </p>
+
+        <div class="hero-heart">💗</div>
+
+        <a href="#intro" class="romantic-btn">
+            Enter My Heart ♡
+        </a>
+
+        <div class="scroll-note">
+            SCROLL DOWN, MY LOVE ↓
+        </div>
+
+    </div>
+
+</header>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#intro">For You</a>
+    <a href="#memories">Memories</a>
+    <a href="#feelings">My Feelings</a>
+    <a href="#reasons">Why You</a>
+    <a href="#letters">Letters</a>
+    <a href="#video">Our Video</a>
+    <a href="#promise">My Promise</a>
+    <a href="#finale">Birthday Wish</a>
+</nav>
+
+<!-- A PERSONAL INTRODUCTION -->
+
+<section class="intro" id="intro">
+
+    <div class="eyebrow">A message from my heart</div>
+
+    <h2 class="section-title">For the Girl I Adore</h2>
+
+    <div class="intro-card">
+
+        <p>
+            My Kinzuu, today I don't just want to wish you
+            a happy birthday.
+        </p>
+
+        <p>
+            I want to remind you how precious you are,
+            how deeply you are appreciated,
+            and how much happiness your existence
+            brings into my life.
+        </p>
+
+        <p>
+            There are so many things I feel but sometimes
+            cannot explain properly. Maybe these little
+            words can say some of them.
+        </p>
+
+        <div class="heart-divider">♡ ♡ ♡</div>
+
+        <p class="script" style="font-size:43px;color:#cf6d9d;">
+            This is all for you, my love.
+        </p>
+
+    </div>
+</section>
+
+<!-- OUR MEMORIES -->
+
+<section class="memories" id="memories">
+
+    <div class="eyebrow">Pieces of our story</div>
+
+    <h2 class="section-title">Our Beautiful Memories</h2>
+
+    <p class="section-subtitle">
+        I wish I could pause every beautiful moment,
+        hold it close, and live it again.
+        Every photograph carries a feeling I never want to lose.
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo-card">
+            <img src="2.jpeg"
+                 alt="A beautiful memory together">
+            <p>A moment I will always treasure ❤️</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="8.jpeg"
+                 alt="A sweet moment together">
+            <p>My favorite view is you 🥹</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="4.jpeg"
+                 alt="Together in a beautiful moment">
+            <p>My favorite place is beside you 💕</p>
+        </div>
+
+    </div>
+
+    <div class="heart-divider">♡ ♡ ♡</div>
+
+    <p class="script" style="font-size:37px;">
+        And I hope we create a million more memories.
+    </p>
+
+</section>
+
+<!-- DEEP FEELINGS -->
+
+<section class="feelings" id="feelings">
+
+    <div class="eyebrow">What my heart wants to tell you</div>
+
+    <h2 class="section-title">Things I Don't Always Say</h2>
+
+    <div class="feelings-box">
+
+        <p>
+            My love, sometimes I sit quietly and think about
+            how beautiful it is that you became such an
+            important part of my life.
+        </p>
+
+        <p>
+            I don't think you realize how much happiness
+            your little things bring me. Your smile, your voice,
+            your expressions, your way of being yourself —
+            even the smallest things about you have a special
+            place in my heart.
+        </p>
+
+        <p>
+            You are not someone I want to remember only on
+            special days. You are someone I want to appreciate
+            on ordinary days too. On the quiet mornings,
+            on difficult evenings, in random conversations,
+            and in all those little moments that make life real.
+        </p>
+
+        <p>
+            I know neither of us is perfect. Life is not always
+            easy, and words are sometimes difficult to express.
+            But I want you to know that your feelings matter
+            to me, your happiness matters to me, and you deserve
+            to feel loved, respected, and understood.
+        </p>
+
+        <p>
+            If I could give you one thing beyond every gift,
+            I would give you the ability to see yourself
+            through my eyes for just one moment.
+            Maybe then you would understand how special
+            you truly are to me.
+        </p>
+
+        <div class="heart-divider">♡</div>
+
+        <div class="signature">
+            I am so lucky to have you.
+        </div>
+
+    </div>
+</section>
+
+<!-- REASONS -->
+
+<section class="reasons" id="reasons">
+
+    <div class="eyebrow">A thousand reasons</div>
+
+    <h2 class="section-title">Why You Are So Special</h2>
+
+    <p class="section-subtitle">
+        I could write a thousand reasons, but here are
+        just a few that come straight from my heart.
+    </p>
+
+    <div class="reason-grid">
+
+        <div class="reason">
+            <span>🌸</span>
+            <h3>Your Smile</h3>
+            <p>
+                Because it makes even the simplest day
+                feel a little more beautiful.
+            </p>
+        </div>
+
+        <div class="reason">
+            <span>💗</span>
+            <h3>Your Heart</h3>
+            <p>
+                Because the person you are means more
+                to me than any perfect appearance.
+            </p>
+        </div>
+
+        <div class="reason">
+            <span>🦋</span>
+            <h3>Your Presence</h3>
+            <p>
+                Because having you around makes ordinary
+                moments feel special.
+            </p>
+        </div>
+
+        <div class="reason">
+            <span>✨</span>
+            <h3>Your Little Things</h3>
+            <p>
+                Your expressions, your laughter,
+                and all the tiny things that make you you.
+            </p>
+        </div>
+
+        <div class="reason">
+            <span>🥹</span>
+            <h3>Your Importance</h3>
+            <p>
+                Because you are someone I genuinely
+                want to see happy and successful.
+            </p>
+        </div>
+
+        <div class="reason">
+            <span>❤️</span>
+            <h3>Simply You</h3>
+            <p>
+                Because I don't need a thousand reasons.
+                Being you is already enough.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LOVE LETTERS -->
+
+<section class="letters-section" id="letters">
+
+    <div class="eyebrow">Open these with your heart</div>
+
+    <h2 class="section-title">Letters Written for You</h2>
+
+    <p class="section-subtitle">
+        Each envelope holds a feeling.
+        Open them one by one, my Kinzuu. 💌
+    </p>
+
+    <div class="letters-grid">
+
+        <button class="letter-card" onclick="openLetter(0)">
+            <span>💌</span>
+            <h3>Why I Choose You</h3>
+            <p>A feeling from my heart</p>
+        </button>
+
+        <button class="letter-card" onclick="openLetter(1)">
+            <span>🌷</span>
+            <h3>Your Beautiful Soul</h3>
+            <p>What makes you special</p>
+        </button>
+
+        <button class="letter-card" onclick="openLetter(2)">
+            <span>🥹</span>
+            <h3>When I Miss You</h3>
+            <p>A little confession</p>
+        </button>
+
+        <button class="letter-card" onclick="openLetter(3)">
+            <span>❤️</span>
+            <h3>My Promise to You</h3>
+            <p>Words I want you to remember</p>
+        </button>
+
+        <button class="letter-card" onclick="openLetter(4)">
+            <span>🦋</span>
+            <h3>Our Tomorrow</h3>
+            <p>A dream I hold close</p>
+        </button>
+
+        <button class="letter-card" onclick="openLetter(5)">
+            <span>💝</span>
+            <h3>My Final Letter</h3>
+            <p>Read this till the end</p>
+        </button>
+
+    </div>
+
+</section>
+
+<!-- LETTER MODAL -->
+
+<div class="modal" id="letterModal"
+     onclick="closeOutside(event)">
+
+    <div class="modal-paper">
+
+        <button class="close" onclick="closeLetter()"
+                aria-label="Close">&times;</button>
+
+        <div class="eyebrow">A letter from me to you</div>
+
+        <h2 id="letterTitle">My Love</h2>
+
+        <p id="letterText"></p>
+
+        <div class="heart-divider">♡ ♡ ♡</div>
+
+        <p class="script"
+           style="font-size:38px;text-align:center;color:#d16f9e;">
+            With all my love ❤️
+        </p>
+
+    </div>
+
+</div>
+
+<!-- VIDEO -->
+
+<section class="video-section" id="video">
+
+    <div class="eyebrow">A little piece of us</div>
+
+    <h2 class="section-title">Our Story in Motion</h2>
+
+    <p class="section-subtitle">
+        Some feelings are difficult to put into words.
+        Maybe this little video can say a few of them.
+    </p>
+
+    <div class="video-frame">
+
+        <video controls playsinline preload="metadata">
+            <source src="video.mp4"
+                    type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+    </div>
+
+    <p class="script" style="font-size:35px;">
+        Every second with you is a memory worth keeping.
+    </p>
+
+</section>
+
+<!-- PROMISE -->
+
+<section class="promise-section" id="promise">
+
+    <div class="eyebrow">A promise from my heart</div>
+
+    <h2 class="section-title">I Want You to Always Know</h2>
+
+    <div class="promise-card">
+
+        <p>
+            You never have to be perfect to be loved.
+        </p>
+
+        <p>
+            You never have to hide your feelings to be understood.
+        </p>
+
+        <p>
+            Your dreams deserve encouragement.
+            Your voice deserves to be heard.
+            Your happiness deserves to be celebrated.
+        </p>
+
+        <p>
+            I want to keep learning about you,
+            keep appreciating you,
+            and keep finding new reasons to make you smile.
+        </p>
+
+        <p>
+            I cannot predict every day that life will bring,
+            but I can tell you that you are someone
+            I deeply value.
+        </p>
+
+        <div class="heart-divider">♡</div>
+
+        <p class="script" style="font-size:42px;color:#d16f9e;">
+            You are precious to me, My Kinzuu.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FINAL BIRTHDAY SURPRISE -->
+
+<section class="finale" id="finale">
+
+    <div class="eyebrow">The most special part</div>
+
+    <h2 class="section-title">One Last Thing, Birthday Girl</h2>
+
+    <p class="finale-intro">
+        Before you leave this little world I made for you,
+        there is one final message waiting.
+        Take your time, make a wish, and open your heart. 💗
+    </p>
+
+    <div class="cake">🎂</div>
+
+    <button class="romantic-btn" onclick="openFinale()">
+        Open Your Final Surprise 💝
+    </button>
+
+    <div class="final-message" id="finalMessage">
+
+        <div class="eyebrow">To my one and only Kinzuu</div>
+
+        <h2 class="section-title">Happy Birthday, My Love!</h2>
+
+        <p>
+            Today, I wish you a life full of beautiful surprises,
+            genuine happiness, peaceful nights,
+            successful dreams, and countless reasons to smile.
+        </p>
+
+        <p>
+            I hope every year brings you closer to the person
+            you dream of becoming. I hope you never doubt
+            your worth, never stop believing in yourself,
+            and never forget how much you deserve good things.
+        </p>
+
+        <p>
+            Thank you for being a beautiful part of my life.
+            Thank you for the memories, the smiles,
+            the conversations, and the feelings that words
+            sometimes cannot explain.
+        </p>
+
+        <p>
+            If I had the chance to make one birthday wish
+            for myself, it would be that I get to see
+            many more of your birthdays, celebrate your
+            achievements, and share countless happy moments.
+        </p>
+
+        <p>
+            Today is your day, so smile a little more,
+            laugh a little louder, and enjoy every moment.
+            You deserve all the happiness in this world.
+        </p>
+
+        <div class="heart-divider">♡ ♡ ♡</div>
+
+        <h2 class="script">
+            Happy Birthday, My Kinzuu!
+        </h2>
+
+        <p class="script" style="font-size:35px;color:#c96d9c;">
+            I love you more than these words can ever express.
+        </p>
+
+        <p style="font-size:13px;">
+            Always remember: You are loved. You are precious.
+            And you will always have a special place in my heart. ❤️
+        </p>
+
+        <p class="script"
+           style="font-size:38px;text-align:center;">
+            Forever with love, yours. 💋
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <div style="font-family:'Great Vibes';font-size:34px;color:#cf78a3;">
+        Made with love, only for My Kinzuu
+    </div>
+    Every word, every memory, every little detail — for you. ❤️
+    <br>
+    Endlessly special. Endlessly loved.
+</footer>
+
+<script>
+
+/* FLOATING HEARTS */
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+
+    const symbols = ["♡", "💗", "💕", "💖", "🌸", "✨"];
+
+    heart.textContent =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (14 + Math.random() * 23) + "px";
+
+    const duration = 7 + Math.random() * 7;
+
+    heart.style.animationDuration = duration + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), duration * 1000);
+}
+
+setInterval(createHeart, 800);
+
+
+/* LOVE LETTERS */
+
+const letters = [
+
+{
+title: "Why I Choose You ❤️",
+text: `My Kinzuu,
+
+I don't choose you because life is always easy or because every moment is perfect. I choose you because something about you makes my heart feel that you are someone worth caring for, appreciating, and growing with.
+
+I love your presence, your personality, your little habits, and the beautiful person you are.
+
+I don't need you to be anyone else. I just want you to always feel comfortable being yourself.
+
+You are special to me, and I hope I never stop showing you that.`
+},
+
+{
+title: "Your Beautiful Soul 🌷",
+text: `My beautiful girl,
+
+I wish you could see how wonderful you are. Not just because of your smile or the way you look, but because of the person you are inside.
+
+I want you to feel confident in your dreams, proud of your progress, and gentle with yourself on difficult days.
+
+You deserve kindness, respect, peace, and a happiness that does not depend on anyone else's approval.
+
+Please never forget your worth, my love.`
+},
+
+{
+title: "When I Miss You 🥹",
+text: `Sometimes I miss you in the smallest moments.
+
+I might see something funny and wish I could share it with you. I might hear a song and think of you. I might have a beautiful day and wish you were part of that exact moment.
+
+It's funny how one person can become part of so many little thoughts.
+
+You cross my mind in ways I cannot always explain.
+
+And every time you do, I feel grateful that you are part of my life.`
+},
+
+{
+title: "My Promise to You ❤️",
+text: `My Kinzuu,
+
+I promise to keep respecting you, listening to you, and appreciating the person you are.
+
+I promise to take your feelings seriously and never make you feel that your emotions are unimportant.
+
+I want us to be able to laugh together, talk honestly, support each other's dreams, and learn from our mistakes.
+
+I know love is not only about beautiful words. It is also about patience, understanding, respect, and actions.
+
+And I hope I can keep showing you all of those things.`
+},
+
+{
+title: "Our Tomorrow 🦋",
+text: `When I think about tomorrow, I hope it brings us more beautiful memories.
+
+More silly conversations. More laughter. More photographs. More achievements to celebrate. More ordinary days that become unforgettable simply because we shared them.
+
+I hope we keep growing as individuals and keep encouraging each other.
+
+I don't know exactly what every tomorrow will look like, but I know I want to fill it with kindness, appreciation, and beautiful memories.`
+},
+
+{
+title: "My Final Letter 💝",
+text: `My dearest Kinzuu,
+
+If you remember only one thing from this little website, let it be this:
+
+You matter.
+
+Your smile matters. Your dreams matter. Your happiness matters. Your feelings matter.
+
+I hope you never feel that you are not enough, because you are already a beautiful person deserving of love and respect.
+
+Thank you for being part of my story.
+
+Happy Birthday, my beautiful girl.
+
+May your life be as beautiful as the happiness you bring into mine.
+
+I love you, My Kinzuu. ❤️`
+}
+
+];
+
+
+/* OPEN LETTER */
+
+function openLetter(index) {
+
+    document.getElementById("letterTitle").textContent =
+        letters[index].title;
+
+    document.getElementById("letterText").textContent =
+        letters[index].text;
+
+    document.getElementById("letterModal")
+        .classList.add("show");
+
+    document.body.style.overflow = "hidden";
+}
+
+
+/* CLOSE LETTER */
+
+function closeLetter() {
+
+    document.getElementById("letterModal")
+        .classList.remove("show");
+
+    document.body.style.overflow = "";
+}
+
+function closeOutside(event) {
+
+    if (event.target.id === "letterModal") {
+        closeLetter();
+    }
+}
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeLetter();
+    }
+
+});
+
+
+/* BACKGROUND MUSIC */
+
+const music = document.getElementById("music");
+
+const musicButton =
+    document.getElementById("musicButton");
+
+async function toggleMusic() {
+
+    if (music.paused) {
+
+        try {
+
+            await music.play();
+
+            musicButton.textContent = "♫ Pause Our Song";
+
+        } catch (error) {
+
+            alert("Please add your song at music/our-song.mp3");
+
+        }
+
+    } else {
+
+        music.pause();
+
+        musicButton.textContent = "♫ Play Our Song";
+
+    }
+}
+
+
+/* CONFETTI */
+
+function celebrate() {
+
+    const pieces = ["💗", "💕", "🌸", "✨", "💖", "🎉"];
+
+    for (let i = 0; i < 90; i++) {
+
+        const item = document.createElement("div");
+
+        item.className = "confetti";
+
+        item.textContent =
+            pieces[Math.floor(Math.random() * pieces.length)];
+
+        item.style.left = Math.random() * 100 + "vw";
+
+        item.style.fontSize =
+            (13 + Math.random() * 23) + "px";
+
+        item.style.animationDuration =
+            (3 + Math.random() * 4) + "s";
+
+        document.body.appendChild(item);
+
+        setTimeout(() => item.remove(), 7500);
+    }
+
+}
+
+
+/* FINAL SURPRISE */
+
+function openFinale() {
+
+    const message =
+        document.getElementById("finalMessage");
+
+    const button =
+        document.querySelector(".finale .romantic-btn");
+
+    message.classList.add("show");
+
+    button.textContent = "Your birthday surprise is open ❤️";
+
+    button.disabled = true;
+
+    celebrate();
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+</script>
+
+</body>
+</html>
